@@ -1,0 +1,68 @@
+# ==========================================
+# DataVortex
+# ==========================================
+
+# Python Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+dist/
+build/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Testing and Coverage
+coverage/
+.coverage
+htmlcov/
+
+# Local Database Files
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+*.duckdb.wal
+
+# DataVortex Local Dataset Storage
+/server/uploads/
+/server/storage/
+/server/temp/
+/server/data/raw/
+/server/data/processed/
+
+# Celery
+celerybeat-schedule*
+celerybeat.pid
+
+# Redis
+dump.rdb
+
+# Temporary Files
+*.tmp
+*.bak

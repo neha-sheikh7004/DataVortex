@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+from app.api.v1.router import api_router
 
 app = FastAPI(
     title = "DataVortex API" , 
@@ -6,7 +7,7 @@ app = FastAPI(
     version = "0.1.0" , 
 )
 
-@app.get("/")
+@app.get("/" , tags = {"Root"})
 def root():
     return {
         "Success" : True, 
@@ -14,10 +15,7 @@ def root():
         "Service" : "DataVortex Backend" ,
     }
 
-@app.get("/health") 
-def health_check():
-    return {
-        "Success" : True, 
-        "Status" : "healthy" ,
-        "Service" : "DataVortex Backend" ,
-    }
+app.include_router(
+    api_router, 
+    prefix = "/api/v1"
+)
